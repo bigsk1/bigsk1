@@ -12,11 +12,11 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
   <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#10](https://github.com/bigsk1/whatsup/pull/10) in [bigsk1/whatsup](https://github.com/bigsk1/whatsup)
-2. 💪 Opened PR [#10](https://github.com/bigsk1/whatsup/pull/10) in [bigsk1/whatsup](https://github.com/bigsk1/whatsup)
-3. 🎉 Merged PR [#5](https://github.com/bigsk1/whatsup/pull/5) in [bigsk1/whatsup](https://github.com/bigsk1/whatsup)
-4. 💪 Opened PR [#5](https://github.com/bigsk1/whatsup/pull/5) in [bigsk1/whatsup](https://github.com/bigsk1/whatsup)
-5. 🎉 Merged PR [#4](https://github.com/bigsk1/whatsup/pull/4) in [bigsk1/whatsup](https://github.com/bigsk1/whatsup)
+1. 🚀 Published release [v1.1.3 - Dependency Refresh and Docker Health Check](https://github.com/bigsk1/jarvis-monitor/releases/tag/v1.1.3) in [bigsk1/jarvis-monitor](https://github.com/bigsk1/jarvis-monitor)
+2. 🎉 Merged PR [#10](https://github.com/bigsk1/whatsup/pull/10) in [bigsk1/whatsup](https://github.com/bigsk1/whatsup)
+3. 💪 Opened PR [#10](https://github.com/bigsk1/whatsup/pull/10) in [bigsk1/whatsup](https://github.com/bigsk1/whatsup)
+4. 🎉 Merged PR [#5](https://github.com/bigsk1/whatsup/pull/5) in [bigsk1/whatsup](https://github.com/bigsk1/whatsup)
+5. 💪 Opened PR [#5](https://github.com/bigsk1/whatsup/pull/5) in [bigsk1/whatsup](https://github.com/bigsk1/whatsup)
 6. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901283978) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
 7. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901185875) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
 8. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901178957) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)

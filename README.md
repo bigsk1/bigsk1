@@ -12,11 +12,11 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
   <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#50](https://github.com/bigsk1/supa-crawl-chat/pull/50) in [bigsk1/supa-crawl-chat](https://github.com/bigsk1/supa-crawl-chat)
-2. 💪 Opened PR [#50](https://github.com/bigsk1/supa-crawl-chat/pull/50) in [bigsk1/supa-crawl-chat](https://github.com/bigsk1/supa-crawl-chat)
-3. ❌ Closed PR [#49](https://github.com/bigsk1/supa-crawl-chat/pull/49) in [bigsk1/supa-crawl-chat](https://github.com/bigsk1/supa-crawl-chat)
-4. ❌ Closed PR [#48](https://github.com/bigsk1/supa-crawl-chat/pull/48) in [bigsk1/supa-crawl-chat](https://github.com/bigsk1/supa-crawl-chat)
-5. ❌ Closed PR [#47](https://github.com/bigsk1/supa-crawl-chat/pull/47) in [bigsk1/supa-crawl-chat](https://github.com/bigsk1/supa-crawl-chat)
+1. 🎉 Merged PR [#9](https://github.com/bigsk1/easy-mouse-connect/pull/9) in [bigsk1/easy-mouse-connect](https://github.com/bigsk1/easy-mouse-connect)
+2. 💪 Opened PR [#9](https://github.com/bigsk1/easy-mouse-connect/pull/9) in [bigsk1/easy-mouse-connect](https://github.com/bigsk1/easy-mouse-connect)
+3. 🎉 Merged PR [#50](https://github.com/bigsk1/supa-crawl-chat/pull/50) in [bigsk1/supa-crawl-chat](https://github.com/bigsk1/supa-crawl-chat)
+4. 💪 Opened PR [#50](https://github.com/bigsk1/supa-crawl-chat/pull/50) in [bigsk1/supa-crawl-chat](https://github.com/bigsk1/supa-crawl-chat)
+5. ❌ Closed PR [#49](https://github.com/bigsk1/supa-crawl-chat/pull/49) in [bigsk1/supa-crawl-chat](https://github.com/bigsk1/supa-crawl-chat)
 6. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901283978) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
 7. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901185875) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
 8. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901178957) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)

@@ -12,11 +12,11 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
   <!--START_SECTION:activity-->
-1. 🚀 Published release [Container Proxy 1.1.2](https://github.com/bigsk1/container-proxy/releases/tag/v1.1.2) in [bigsk1/container-proxy](https://github.com/bigsk1/container-proxy)
-2. ❗ Opened issue [#3413](https://github.com/awesome-selfhosted/awesome-selfhosted-data/issues/3413) in [awesome-selfhosted/awesome-selfhosted-data](https://github.com/awesome-selfhosted/awesome-selfhosted-data)
-3. ℹ️ Labeled issue [#3413](https://github.com/awesome-selfhosted/awesome-selfhosted-data/issues/3413) in [awesome-selfhosted/awesome-selfhosted-data](https://github.com/awesome-selfhosted/awesome-selfhosted-data)
-4. 💪 Opened PR [#6665](https://github.com/wailsapp/wails/pull/6665) in [wailsapp/wails](https://github.com/wailsapp/wails)
-5. 🎉 Merged PR [#94](https://github.com/bigsk1/voice-chat-ai/pull/94) in [bigsk1/voice-chat-ai](https://github.com/bigsk1/voice-chat-ai)
+1. 🎉 Merged PR [#95](https://github.com/bigsk1/voice-chat-ai/pull/95) in [bigsk1/voice-chat-ai](https://github.com/bigsk1/voice-chat-ai)
+2. 💪 Opened PR [#95](https://github.com/bigsk1/voice-chat-ai/pull/95) in [bigsk1/voice-chat-ai](https://github.com/bigsk1/voice-chat-ai)
+3. 🚀 Published release [Matrix Crypto 0.1.1](https://github.com/bigsk1/matrix-crypto/releases/tag/v0.1.1) in [bigsk1/matrix-crypto](https://github.com/bigsk1/matrix-crypto)
+4. 🚀 Published release [Container Proxy 1.1.2](https://github.com/bigsk1/container-proxy/releases/tag/v1.1.2) in [bigsk1/container-proxy](https://github.com/bigsk1/container-proxy)
+5. ❗ Opened issue [#3413](https://github.com/awesome-selfhosted/awesome-selfhosted-data/issues/3413) in [awesome-selfhosted/awesome-selfhosted-data](https://github.com/awesome-selfhosted/awesome-selfhosted-data)
 6. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901283978) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
 7. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901185875) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
 8. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901178957) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)

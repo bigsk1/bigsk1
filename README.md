@@ -12,11 +12,11 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
   <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#95](https://github.com/bigsk1/voice-chat-ai/pull/95) in [bigsk1/voice-chat-ai](https://github.com/bigsk1/voice-chat-ai)
-2. 💪 Opened PR [#95](https://github.com/bigsk1/voice-chat-ai/pull/95) in [bigsk1/voice-chat-ai](https://github.com/bigsk1/voice-chat-ai)
-3. 🚀 Published release [Matrix Crypto 0.1.1](https://github.com/bigsk1/matrix-crypto/releases/tag/v0.1.1) in [bigsk1/matrix-crypto](https://github.com/bigsk1/matrix-crypto)
-4. 🚀 Published release [Container Proxy 1.1.2](https://github.com/bigsk1/container-proxy/releases/tag/v1.1.2) in [bigsk1/container-proxy](https://github.com/bigsk1/container-proxy)
-5. ❗ Opened issue [#3413](https://github.com/awesome-selfhosted/awesome-selfhosted-data/issues/3413) in [awesome-selfhosted/awesome-selfhosted-data](https://github.com/awesome-selfhosted/awesome-selfhosted-data)
+1. ❌ Closed PR [#1](https://github.com/AhmadBilalAmjad/project_3D_developer_portfolio/pull/1) in [AhmadBilalAmjad/project_3D_developer_portfolio](https://github.com/AhmadBilalAmjad/project_3D_developer_portfolio)
+2. 💪 Opened PR [#1](https://github.com/AhmadBilalAmjad/project_3D_developer_portfolio/pull/1) in [AhmadBilalAmjad/project_3D_developer_portfolio](https://github.com/AhmadBilalAmjad/project_3D_developer_portfolio)
+3. 🎉 Merged PR [#95](https://github.com/bigsk1/voice-chat-ai/pull/95) in [bigsk1/voice-chat-ai](https://github.com/bigsk1/voice-chat-ai)
+4. 💪 Opened PR [#95](https://github.com/bigsk1/voice-chat-ai/pull/95) in [bigsk1/voice-chat-ai](https://github.com/bigsk1/voice-chat-ai)
+5. 🚀 Published release [Matrix Crypto 0.1.1](https://github.com/bigsk1/matrix-crypto/releases/tag/v0.1.1) in [bigsk1/matrix-crypto](https://github.com/bigsk1/matrix-crypto)
 6. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901283978) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
 7. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901185875) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
 8. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901178957) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)

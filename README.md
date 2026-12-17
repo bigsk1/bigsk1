@@ -12,11 +12,11 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
   <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#1](https://github.com/bigsk1/Qwen3-TTS-Openai-Fastapi/pull/1) in [bigsk1/Qwen3-TTS-Openai-Fastapi](https://github.com/bigsk1/Qwen3-TTS-Openai-Fastapi)
-2. 💪 Opened PR [#1](https://github.com/bigsk1/Qwen3-TTS-Openai-Fastapi/pull/1) in [bigsk1/Qwen3-TTS-Openai-Fastapi](https://github.com/bigsk1/Qwen3-TTS-Openai-Fastapi)
-3. 🎉 Merged PR [#101](https://github.com/bigsk1/voice-chat-ai/pull/101) in [bigsk1/voice-chat-ai](https://github.com/bigsk1/voice-chat-ai)
-4. 💪 Opened PR [#101](https://github.com/bigsk1/voice-chat-ai/pull/101) in [bigsk1/voice-chat-ai](https://github.com/bigsk1/voice-chat-ai)
-5. 🎉 Merged PR [#100](https://github.com/bigsk1/voice-chat-ai/pull/100) in [bigsk1/voice-chat-ai](https://github.com/bigsk1/voice-chat-ai)
+1. 🔒 Closed issue [#12](https://github.com/bigsk1/whatsup/issues/12) in [bigsk1/whatsup](https://github.com/bigsk1/whatsup)
+2. 🎉 Merged PR [#1](https://github.com/bigsk1/Qwen3-TTS-Openai-Fastapi/pull/1) in [bigsk1/Qwen3-TTS-Openai-Fastapi](https://github.com/bigsk1/Qwen3-TTS-Openai-Fastapi)
+3. 💪 Opened PR [#1](https://github.com/bigsk1/Qwen3-TTS-Openai-Fastapi/pull/1) in [bigsk1/Qwen3-TTS-Openai-Fastapi](https://github.com/bigsk1/Qwen3-TTS-Openai-Fastapi)
+4. 🎉 Merged PR [#101](https://github.com/bigsk1/voice-chat-ai/pull/101) in [bigsk1/voice-chat-ai](https://github.com/bigsk1/voice-chat-ai)
+5. 💪 Opened PR [#101](https://github.com/bigsk1/voice-chat-ai/pull/101) in [bigsk1/voice-chat-ai](https://github.com/bigsk1/voice-chat-ai)
 6. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901283978) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
 7. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901185875) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
 8. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901178957) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)

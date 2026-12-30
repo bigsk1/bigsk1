@@ -12,11 +12,11 @@
   <summary>:zap: Recent GitHub Activity</summary>
   
   <!--START_SECTION:activity-->
-1. 🚀 Published release [Jarvis Companion 0.6.1](https://github.com/bigsk1/jarvis-firefox-extension/releases/tag/v0.6.1) in [bigsk1/jarvis-firefox-extension](https://github.com/bigsk1/jarvis-firefox-extension)
-2. 🔒 Closed issue [#12](https://github.com/bigsk1/whatsup/issues/12) in [bigsk1/whatsup](https://github.com/bigsk1/whatsup)
-3. 🎉 Merged PR [#1](https://github.com/bigsk1/Qwen3-TTS-Openai-Fastapi/pull/1) in [bigsk1/Qwen3-TTS-Openai-Fastapi](https://github.com/bigsk1/Qwen3-TTS-Openai-Fastapi)
-4. 💪 Opened PR [#1](https://github.com/bigsk1/Qwen3-TTS-Openai-Fastapi/pull/1) in [bigsk1/Qwen3-TTS-Openai-Fastapi](https://github.com/bigsk1/Qwen3-TTS-Openai-Fastapi)
-5. 🎉 Merged PR [#101](https://github.com/bigsk1/voice-chat-ai/pull/101) in [bigsk1/voice-chat-ai](https://github.com/bigsk1/voice-chat-ai)
+1. 🎉 Merged PR [#6665](https://github.com/wailsapp/wails/pull/6665) in [wailsapp/wails](https://github.com/wailsapp/wails)
+2. 🚀 Published release [Jarvis Companion 0.6.1](https://github.com/bigsk1/jarvis-firefox-extension/releases/tag/v0.6.1) in [bigsk1/jarvis-firefox-extension](https://github.com/bigsk1/jarvis-firefox-extension)
+3. 🔒 Closed issue [#12](https://github.com/bigsk1/whatsup/issues/12) in [bigsk1/whatsup](https://github.com/bigsk1/whatsup)
+4. 🎉 Merged PR [#1](https://github.com/bigsk1/Qwen3-TTS-Openai-Fastapi/pull/1) in [bigsk1/Qwen3-TTS-Openai-Fastapi](https://github.com/bigsk1/Qwen3-TTS-Openai-Fastapi)
+5. 💪 Opened PR [#1](https://github.com/bigsk1/Qwen3-TTS-Openai-Fastapi/pull/1) in [bigsk1/Qwen3-TTS-Openai-Fastapi](https://github.com/bigsk1/Qwen3-TTS-Openai-Fastapi)
 6. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901283978) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
 7. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901185875) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
 8. 🗣 Commented on [#1497](https://github.com/cotes2020/jekyll-theme-chirpy/issues/1497#issuecomment-1901178957) in [cotes2020/jekyll-theme-chirpy](https://github.com/cotes2020/jekyll-theme-chirpy)
